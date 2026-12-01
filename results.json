@@ -1,5 +1,5 @@
 {
- "built": "2026-11-26",
+ "built": "2026-12-01",
  "headline": {
   "books": 3226,
   "female": 308344,
@@ -41422,24 +41422,26 @@
     "countries": 84,
     "raw_children": 45.08,
     "raw_adults": 33.51,
+    "same_books_raw_gap": -8.0,
     "within_book_gap": -3.11,
     "ci": [
-     -5.74,
-     -0.1
+     -6.83,
+     0.43
     ]
    },
    "grade_within_country_subject": {
-    "lower_vs_primary": -6.29,
+    "lower_vs_primary": -6.292,
     "lower_ci": [
-     -9.44,
-     -3.3
+     -10.34,
+     -2.19
     ],
-    "upper_vs_primary": -6.15,
+    "upper_vs_primary": -6.148,
     "upper_ci": [
-     -9.56,
-     -2.84
+     -10.43,
+     -1.88
     ],
-    "books": 5212
+    "books": 5212,
+    "with_subject": 1582
    },
    "age_by_subject": {
     "Language": {

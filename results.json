@@ -1691,9 +1691,11 @@
     "intercept": 42.006,
     "lo": -2.133,
     "hi": 2.095,
+    "p": 0.986,
     "r": -0.03,
     "books": 2791,
-    "countries": 40
+    "countries": 40,
+    "holm": 1.0
    }
   },
   {
@@ -1985,9 +1987,11 @@
     "intercept": 33.071,
     "lo": -4.406,
     "hi": 20.524,
+    "p": 0.198,
     "r": 0.18,
     "books": 2870,
-    "countries": 39
+    "countries": 39,
+    "holm": 0.992
    }
   },
   {
@@ -2285,9 +2289,11 @@
     "intercept": 40.576,
     "lo": -0.068,
     "hi": 0.16,
+    "p": 0.419,
     "r": 0.08,
     "books": 2878,
-    "countries": 40
+    "countries": 40,
+    "holm": 1.0
    }
   },
   {
@@ -2579,9 +2585,11 @@
     "intercept": 37.876,
     "lo": -0.072,
     "hi": 0.227,
+    "p": 0.302,
     "r": 0.25,
     "books": 2837,
-    "countries": 39
+    "countries": 39,
+    "holm": 1.0
    }
   },
   {
@@ -2884,9 +2892,11 @@
     "intercept": 33.485,
     "lo": 0.02,
     "hi": 0.204,
+    "p": 0.018,
     "r": 0.18,
     "books": 2903,
-    "countries": 41
+    "countries": 41,
+    "holm": 0.129
    }
   },
   {
@@ -3124,9 +3134,11 @@
     "intercept": 48.715,
     "lo": -0.33,
     "hi": -0.05,
+    "p": 0.01,
     "r": -0.38,
     "books": 2526,
-    "countries": 30
+    "countries": 30,
+    "holm": 0.076
    }
   },
   {
@@ -3334,9 +3346,11 @@
     "intercept": 44.555,
     "lo": -0.138,
     "hi": 0.073,
+    "p": 0.529,
     "r": -0.01,
     "books": 2266,
-    "countries": 25
+    "countries": 25,
+    "holm": 1.0
    }
   },
   {
@@ -3616,9 +3630,11 @@
     "intercept": 45.223,
     "lo": -0.224,
     "hi": 0.002,
+    "p": 0.054,
     "r": -0.34,
     "books": 2787,
-    "countries": 37
+    "countries": 37,
+    "holm": 0.324
    }
   }
  ],
@@ -9060,7 +9076,7 @@
   ]
  },
  "pictures": {
-  "made": "2026-11-13",
+  "made": "2026-12-01",
   "manual": "images-3",
   "min_n": 30,
   "countries": [
@@ -41399,20 +41415,20 @@
     {
      "key": "primary",
      "label": "Primary (grades 1–6)",
-     "n": 106793,
-     "share": 43.47
+     "n": 142281,
+     "share": 43.19
     },
     {
      "key": "lower",
      "label": "Lower secondary (7–9)",
-     "n": 29787,
-     "share": 35.29
+     "n": 36478,
+     "share": 35.09
     },
     {
      "key": "upper",
      "label": "Upper secondary (10–13)",
-     "n": 15815,
-     "share": 31.2
+     "n": 18997,
+     "share": 31.01
     }
    ]
   },
@@ -41430,18 +41446,18 @@
     ]
    },
    "grade_within_country_subject": {
-    "lower_vs_primary": -6.292,
+    "lower_vs_primary": -6.509,
     "lower_ci": [
-     -10.34,
-     -2.19
+     -9.66,
+     -3.45
     ],
-    "upper_vs_primary": -6.148,
+    "upper_vs_primary": -7.111,
     "upper_ci": [
-     -10.43,
-     -1.88
+     -10.58,
+     -3.44
     ],
-    "books": 5212,
-    "with_subject": 1582
+    "books": 7099,
+    "with_subject": 1612
    },
    "age_by_subject": {
     "Language": {
@@ -42167,13 +42183,15 @@
      "Taiwan, China"
     ],
     "fit": {
-     "slope": -0.607,
-     "intercept": 45.672,
-     "lo": -2.788,
-     "hi": 1.573,
+     "slope": -0.215,
+     "intercept": 41.885,
+     "lo": -2.334,
+     "hi": 1.905,
+     "p": 0.841,
      "r": -0.02,
      "books": 7286,
-     "countries": 78
+     "countries": 78,
+     "holm": 1.0
     }
    },
    {
@@ -42892,13 +42910,15 @@
      "Libya"
     ],
     "fit": {
-     "slope": -2.075,
-     "intercept": 41.669,
-     "lo": -16.201,
-     "hi": 12.051,
+     "slope": -1.444,
+     "intercept": 41.035,
+     "lo": -14.584,
+     "hi": 11.695,
+     "p": 0.827,
      "r": 0.02,
      "books": 7557,
-     "countries": 78
+     "countries": 78,
+     "holm": 1.0
     }
    },
    {
@@ -43625,13 +43645,15 @@
      "Taiwan, China"
     ],
     "fit": {
-     "slope": 0.05,
-     "intercept": 37.916,
-     "lo": -0.09,
-     "hi": 0.191,
+     "slope": 0.072,
+     "intercept": 37.331,
+     "lo": -0.067,
+     "hi": 0.21,
+     "p": 0.308,
      "r": 0.12,
      "books": 7305,
-     "countries": 79
+     "countries": 79,
+     "holm": 0.923
     }
    },
    {
@@ -44350,13 +44372,15 @@
      "Grenada"
     ],
     "fit": {
-     "slope": 0.071,
-     "intercept": 36.14,
-     "lo": -0.041,
-     "hi": 0.184,
+     "slope": 0.074,
+     "intercept": 35.999,
+     "lo": -0.036,
+     "hi": 0.185,
+     "p": 0.185,
      "r": 0.17,
      "books": 7327,
-     "countries": 78
+     "countries": 78,
+     "holm": 0.74
     }
    },
    {
@@ -45091,13 +45115,15 @@
      "Cuba"
     ],
     "fit": {
-     "slope": 0.08,
-     "intercept": 33.31,
-     "lo": -0.031,
-     "hi": 0.192,
+     "slope": 0.096,
+     "intercept": 32.093,
+     "lo": -0.011,
+     "hi": 0.203,
+     "p": 0.078,
      "r": 0.25,
      "books": 7233,
-     "countries": 80
+     "countries": 80,
+     "holm": 0.392
     }
    },
    {
@@ -45648,13 +45674,15 @@
      "Grenada"
     ],
     "fit": {
-     "slope": -0.114,
-     "intercept": 43.537,
-     "lo": -0.272,
-     "hi": 0.045,
+     "slope": -0.153,
+     "intercept": 44.713,
+     "lo": -0.303,
+     "hi": -0.003,
+     "p": 0.045,
      "r": -0.28,
      "books": 6333,
-     "countries": 57
+     "countries": 57,
+     "holm": 0.348
     }
    },
    {
@@ -46141,13 +46169,15 @@
      "Liberia"
     ],
     "fit": {
-     "slope": -0.084,
-     "intercept": 43.536,
-     "lo": -0.2,
-     "hi": 0.032,
+     "slope": -0.103,
+     "intercept": 44.411,
+     "lo": -0.206,
+     "hi": 0.0,
+     "p": 0.049,
      "r": -0.44,
      "books": 6230,
-     "countries": 49
+     "countries": 49,
+     "holm": 0.348
     }
    },
    {
@@ -46810,13 +46840,15 @@
      "Grenada"
     ],
     "fit": {
-     "slope": -0.08,
-     "intercept": 42.206,
-     "lo": -0.193,
-     "hi": 0.033,
+     "slope": -0.103,
+     "intercept": 42.832,
+     "lo": -0.203,
+     "hi": -0.003,
+     "p": 0.043,
      "r": -0.35,
      "books": 6981,
-     "countries": 71
+     "countries": 71,
+     "holm": 0.348
     }
    }
   ]
